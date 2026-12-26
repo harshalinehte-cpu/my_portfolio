@@ -1,630 +1,706 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Personal portfolio of Harshali Nehte — IT Student, Java Developer, and UI/UX Enthusiast."
-    />
-    <title>Harshali Nehte | Portfolio</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Harshali Nehte — IT Student, Java Developer, and UI/UX Enthusiast."
+  />
+  <title>Harshali Nehte | Portfolio</title>
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
-    <!-- Modern Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
 
-    <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- Ambient Background Glows & Subtle Floating Particles -->
-    <div class="bg-effects" aria-hidden="true">
-      <div class="bg-grid"></div>
-      <div class="glow-blob blob-1"></div>
-      <div class="glow-blob blob-2"></div>
-      <div class="glow-blob blob-3"></div>
-      <div class="particles" id="particles"></div>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Background Effects -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+
+      <a href="#home" class="nav-logo" aria-label="Harshali Nehte Home">
+        <span class="logo-mark">HN</span>
+        <span class="logo-text">Harshali<span class="logo-dot">.</span></span>
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
     </div>
+  </header>
 
-    <!-- ==================== 1. NAVBAR ==================== -->
-    <header class="navbar" id="navbar">
-      <div class="container nav-container">
-        <a href="#home" class="nav-logo" aria-label="Harshali Nehte Home">
-          <span class="logo-mark">HN</span>
-          <span class="logo-text">Harshali<span class="logo-dot">.</span></span>
-        </a>
+  <main>
 
-        <!-- Mobile Menu Button -->
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          type="button"
-          aria-label="Toggle navigation menu"
-          aria-expanded="false"
-          aria-controls="navMenu"
-        >
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </button>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
 
-        <!-- Navigation Links -->
-        <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
-          <ul class="nav-list">
-            <li><a href="#home" class="nav-link active">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-          </ul>
-        </nav>
+        <div class="hero-content reveal">
+
+          <div class="hero-badge">
+            <span class="status-dot"></span>
+            <span>B.Tech IT Student &middot; Bhopal</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <br />
+            <span class="gradient-text">Harshali Nehte</span>
+          </h1>
+
+          <p class="hero-role">
+            IT Student <span class="role-sep">|</span> Java Developer
+            <span class="role-sep">|</span> UI/UX Enthusiast
+          </p>
+
+          <p class="hero-description">
+            Information Technology undergraduate at Bansal Institute of Science and Technology,
+            Bhopal. Focused on writing clean Java code, designing intuitive user interfaces, and
+            organizing structured data with SQL.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials">
+            <span class="social-label">Find me on</span>
+
+            <div class="social-links">
+
+              <!-- GitHub -->
+              <a
+                href="https://github.com/harshalinehte-cpu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+              </a>
+
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/harshali-nehte-a5938632b/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8h4V23h-4V8Zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.16V23h-4V8Z" />
+                </svg>
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Illustration -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="hero-glow-ring" aria-hidden="true"></div>
+
+          <div class="hero-visual-frame">
+            <img
+              src="assets/hero-visual.svg"
+              alt="Stylized developer code editor, UI/UX wireframe, and SQL visual"
+              class="hero-illustration"
+            />
+          </div>
+
+          <div class="float-chip chip-java" aria-hidden="true">
+            <span class="chip-dot dot-purple"></span>
+            <span>Java</span>
+          </div>
+
+          <div class="float-chip chip-uiux" aria-hidden="true">
+            <span class="chip-dot dot-blue"></span>
+            <span>UI/UX Design</span>
+          </div>
+
+          <div class="float-chip chip-sql" aria-hidden="true">
+            <span class="chip-dot dot-blend"></span>
+            <span>SQL</span>
+          </div>
+
+        </div>
+
       </div>
-    </header>
+    </section>
 
-    <main>
-      <!-- ==================== 2. HERO SECTION ==================== -->
-      <section class="hero section" id="home">
-        <div class="container hero-grid">
-          <!-- Left Column: Intro, Heading, Buttons & Social Icons -->
-          <div class="hero-content reveal">
-            <div class="hero-badge">
-              <span class="status-dot"></span>
-              <span>B.Tech IT Student &middot; Bhopal</span>
-            </div>
+    <!-- ==================== ABOUT ME ==================== -->
+    <section class="section" id="about">
+      <div class="container">
 
-            <h1 class="hero-title">
-              Hi, I'm <br />
-              <span class="gradient-text">Harshali Nehte</span>
-            </h1>
+        <div class="section-header reveal">
+          <span class="section-kicker">Get to know me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
 
-            <p class="hero-role">
-              IT Student <span class="role-sep">|</span> Java Developer
-              <span class="role-sep">|</span> UI/UX Enthusiast
+        <div class="about-grid">
+
+          <div class="about-bio card reveal">
+            <div class="card-accent-bar"></div>
+
+            <h3 class="about-heading">
+              Blending <span class="gradient-text">logical code</span> with
+              <span class="gradient-text">clean design</span>.
+            </h3>
+
+            <p class="about-text">
+              I am <strong>Harshali Nehte</strong>, an Information Technology student pursuing my
+              <strong>B.Tech (2024–2028)</strong> at
+              <strong>Bansal Institute of Science and Technology, Bhopal</strong>.
             </p>
 
-            <p class="hero-description">
-              Information Technology undergraduate at Bansal Institute of Science and Technology,
-              Bhopal. Focused on writing clean Java code, designing intuitive user interfaces, and
-              organizing structured data with SQL.
-            </p>
-
-            <div class="hero-buttons">
-              <a href="#projects" class="btn btn-primary">
-                <span>View Projects</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M5 12h14"></path>
-                  <path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </a>
-              <a href="#contact" class="btn btn-secondary">Contact Me</a>
-            </div>
-
-            <!-- Social Icon Links (Replace placeholders with your real profile URLs) -->
-            <div class="hero-socials">
-              <span class="social-label">Find me on</span>
-              <div class="social-links">
-                <a
-                  href="https://github.com/your-username"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="social-icon"
-                  aria-label="GitHub Profile"
-                  title="GitHub"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path
-                      d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
-                    />
-                  </svg>
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/your-profile"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="social-icon"
-                  aria-label="LinkedIn Profile"
-                  title="LinkedIn"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path
-                      d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8h4V23h-4V8Zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.16V23h-4V8Z"
-                    />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Column: Creative Developer Visual with Circular Glow & Floating Badges -->
-          <div class="hero-visual reveal reveal-delay-1">
-            <div class="hero-glow-ring" aria-hidden="true"></div>
-            <div class="hero-visual-frame">
-              <img
-                src="assets/hero-visual.svg"
-                alt="Stylized developer code editor, UI/UX wireframe, and SQL visual"
-                class="hero-illustration"
-              />
-            </div>
-
-            <!-- Small Floating Decorative Chips (Strictly matching the 3 skills) -->
-            <div class="float-chip chip-java" aria-hidden="true">
-              <span class="chip-dot dot-purple"></span>
-              <span>Java</span>
-            </div>
-            <div class="float-chip chip-uiux" aria-hidden="true">
-              <span class="chip-dot dot-blue"></span>
-              <span>UI/UX Design</span>
-            </div>
-            <div class="float-chip chip-sql" aria-hidden="true">
-              <span class="chip-dot dot-blend"></span>
-              <span>SQL</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== 3. ABOUT ME ==================== -->
-      <section class="section" id="about">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-kicker">Get to know me</span>
-            <h2 class="section-title">About Me</h2>
-            <div class="section-line"></div>
-          </div>
-
-          <div class="about-grid">
-            <!-- Main Bio Card -->
-            <div class="about-bio card reveal">
-              <div class="card-accent-bar"></div>
-              <h3 class="about-heading">
-                Blending <span class="gradient-text">logical code</span> with
-                <span class="gradient-text">clean design</span>.
-              </h3>
-              <p class="about-text">
-                I am <strong>Harshali Nehte</strong>, an Information Technology student pursuing my
-                <strong>B.Tech (2024–2028)</strong> at
-                <strong>Bansal Institute of Science and Technology, Bhopal</strong>.
-              </p>
-              <p class="about-text">
-                I enjoy building practical software projects and exploring how thoughtful design
-                makes technology easier to use. Currently, I focus on strengthening my foundation in
-                <strong>Java</strong> programming, crafting clear and user-friendly interfaces
-                through <strong>UI/UX Design</strong>, and working with relational databases using
-                <strong>SQL</strong>.
-              </p>
-            </div>
-
-            <!-- Quick Profile Details Card -->
-            <aside class="about-facts card reveal reveal-delay-1" aria-label="Quick Profile Details">
-              <h3 class="facts-title">Quick Overview</h3>
-              <ul class="facts-list">
-                <li class="fact-item">
-                  <div class="fact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="fact-label">Degree</span>
-                    <strong class="fact-value">B.Tech Information Technology</strong>
-                  </div>
-                </li>
-                <li class="fact-item">
-                  <div class="fact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <rect x="3" y="4" width="18" height="18" rx="2"></rect>
-                      <line x1="16" y1="2" x2="16" y2="6"></line>
-                      <line x1="8" y1="2" x2="8" y2="6"></line>
-                      <line x1="3" y1="10" x2="21" y2="10"></line>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="fact-label">Academic Batch</span>
-                    <strong class="fact-value">2024 – 2028</strong>
-                  </div>
-                </li>
-                <li class="fact-item">
-                  <div class="fact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M3 21h18"></path>
-                      <path d="M5 21V7l7-4 7 4v14"></path>
-                      <path d="M9 21v-6h6v6"></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="fact-label">College</span>
-                    <strong class="fact-value">Bansal Institute of Science &amp; Technology, Bhopal</strong>
-                  </div>
-                </li>
-                <li class="fact-item">
-                  <div class="fact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M12 7v5l3 2"></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="fact-label">Core Focus</span>
-                    <strong class="fact-value">Java &middot; UI/UX Design &middot; SQL</strong>
-                  </div>
-                </li>
-              </ul>
-            </aside>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== 4. SKILLS (ONLY 3) ==================== -->
-      <section class="section" id="skills">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-kicker">What I work with</span>
-            <h2 class="section-title">Skills</h2>
-            <div class="section-line"></div>
-            <p class="section-subtitle">
-              The three core areas I actively build and practice in.
+            <p class="about-text">
+              I enjoy building practical software projects and exploring how thoughtful design
+              makes technology easier to use. Currently, I focus on strengthening my foundation in
+              <strong>Java</strong> programming, crafting clear and user-friendly interfaces
+              through <strong>UI/UX Design</strong>, and working with relational databases using
+              <strong>SQL</strong>.
             </p>
           </div>
 
-          <div class="skills-grid">
-            <!-- Skill 1: Java -->
-            <article class="skill-card card reveal">
-              <div class="skill-header">
-                <div class="skill-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
-                </div>
-                <span class="skill-index">01</span>
-              </div>
-              <h3 class="skill-name">Java</h3>
-              <p class="skill-desc">
-                Object-oriented programming, structured problem-solving, and developing clean
-                desktop and game applications.
-              </p>
-              <div class="skill-pills">
-                <span>OOP</span>
-                <span>Core Logic</span>
-                <span>Problem Solving</span>
-              </div>
-            </article>
+          <aside class="about-facts card reveal reveal-delay-1" aria-label="Quick Profile Details">
 
-            <!-- Skill 2: UI/UX Design -->
-            <article class="skill-card card reveal reveal-delay-1">
-              <div class="skill-header">
-                <div class="skill-icon skill-icon-blue" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
-                    <line x1="3" y1="9" x2="21" y2="9"></line>
-                    <line x1="9" y1="21" x2="9" y2="9"></line>
-                  </svg>
-                </div>
-                <span class="skill-index">02</span>
-              </div>
-              <h3 class="skill-name">UI/UX Design</h3>
-              <p class="skill-desc">
-                Crafting clean visual hierarchies, intuitive layouts, and smooth user experiences
-                focused on clarity and usability.
-              </p>
-              <div class="skill-pills">
-                <span>Layouts</span>
-                <span>Wireframing</span>
-                <span>Usability</span>
-              </div>
-            </article>
+            <h3 class="facts-title">Quick Overview</h3>
 
-            <!-- Skill 3: SQL -->
-            <article class="skill-card card reveal reveal-delay-2">
-              <div class="skill-header">
-                <div class="skill-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+            <ul class="facts-list">
+
+              <li class="fact-item">
+                <div class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
                   </svg>
                 </div>
-                <span class="skill-index">03</span>
-              </div>
-              <h3 class="skill-name">SQL</h3>
-              <p class="skill-desc">
-                Designing structured relational tables, writing accurate queries, and managing
-                organized datasets reliably.
-              </p>
-              <div class="skill-pills">
-                <span>Queries</span>
-                <span>Tables</span>
-                <span>Relational Data</span>
-              </div>
-            </article>
-          </div>
+                <div>
+                  <span class="fact-label">Degree</span>
+                  <strong class="fact-value">B.Tech Information Technology</strong>
+                </div>
+              </li>
+
+              <li class="fact-item">
+                <div class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                </div>
+                <div>
+                  <span class="fact-label">Academic Batch</span>
+                  <strong class="fact-value">2024 – 2028</strong>
+                </div>
+              </li>
+
+              <li class="fact-item">
+                <div class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M3 21h18"></path>
+                    <path d="M5 21V7l7-4 7 4v14"></path>
+                    <path d="M9 21v-6h6v6"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="fact-label">College</span>
+                  <strong class="fact-value">Bansal Institute of Science &amp; Technology, Bhopal</strong>
+                </div>
+              </li>
+
+              <li class="fact-item">
+                <div class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 7v5l3 2"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="fact-label">Core Focus</span>
+                  <strong class="fact-value">Java &middot; UI/UX Design &middot; SQL</strong>
+                </div>
+              </li>
+
+            </ul>
+          </aside>
+
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ==================== 5. PROJECTS (ONLY 2) ==================== -->
-      <section class="section" id="projects">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-kicker">Featured work</span>
-            <h2 class="section-title">Projects</h2>
-            <div class="section-line"></div>
-            <p class="section-subtitle">
-              Practical projects built to apply programming, database, and interface design skills.
-            </p>
-          </div>
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
 
-          <div class="projects-grid">
-            <!-- Project 1: Snake Game -->
-            <article class="project-card card reveal">
-              <div class="project-media">
-                <img src="assets/snake-game.svg" alt="Snake Game Java preview illustration" />
-                <span class="project-badge">Java Project</span>
-              </div>
-              <div class="project-body">
-                <h3 class="project-title">Snake Game</h3>
-                <p class="project-desc">
-                  A classic arcade-style Snake Game developed using Java with responsive keyboard
-                  controls, dynamic food spawning, collision detection, and live score tracking.
-                </p>
-                <div class="project-tags">
-                  <span class="tag">Java</span>
-                </div>
-                <div class="project-footer">
-                  <!-- Replace placeholder URL with your actual GitHub repo link -->
-                  <a
-                    href="https://github.com/your-username/snake-game"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn"
-                  >
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path
-                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
-                      />
-                    </svg>
-                    <span>View on GitHub</span>
-                    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                      <path d="M7 17 17 7"></path>
-                      <path d="M7 7h10v10"></path>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- Project 2: Samadhan AI -->
-            <article class="project-card card reveal reveal-delay-1">
-              <div class="project-media">
-                <img src="assets/samadhan-ai.svg" alt="Samadhan AI group project preview illustration" />
-                <span class="project-badge badge-blue">Group Project</span>
-              </div>
-              <div class="project-body">
-                <h3 class="project-title">Samadhan AI</h3>
-                <p class="project-desc">
-                  A collaborative full-stack web application created as a group project, allowing
-                  users to submit queries and view clear, structured solutions through an intuitive
-                  interface backed by MongoDB.
-                </p>
-                <div class="project-tags">
-                  <span class="tag">HTML</span>
-                  <span class="tag">CSS</span>
-                  <span class="tag">JavaScript</span>
-                  <span class="tag">React.js</span>
-                  <span class="tag">MongoDB</span>
-                </div>
-                <div class="project-footer">
-                  <!-- Replace placeholder URL with your actual GitHub repo link -->
-                  <a
-                    href="https://github.com/your-username/samadhan-ai"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn"
-                  >
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path
-                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
-                      />
-                    </svg>
-                    <span>View on GitHub</span>
-                    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                      <path d="M7 17 17 7"></path>
-                      <path d="M7 7h10v10"></path>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== 6. EDUCATION (TIMELINE) ==================== -->
-      <section class="section" id="education">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-kicker">Academic Journey</span>
-            <h2 class="section-title">Education</h2>
-            <div class="section-line"></div>
-          </div>
-
-          <div class="timeline reveal">
-            <div class="timeline-item">
-              <div class="timeline-marker" aria-hidden="true">
-                <span class="timeline-dot"></span>
-              </div>
-              <div class="timeline-card card">
-                <div class="timeline-top">
-                  <span class="timeline-year">2024 – 2028</span>
-                  <span class="timeline-status">Undergraduate</span>
-                </div>
-                <h3 class="education-degree">B.Tech in Information Technology</h3>
-                <p class="education-college">
-                  Bansal Institute of Science and Technology, Bhopal
-                </p>
-                <p class="education-summary">
-                  Building a strong academic foundation in software development, object-oriented
-                  programming with Java, relational database concepts using SQL, and user-centered
-                  interface design.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== 7. CONTACT ==================== -->
-      <section class="section" id="contact">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-kicker">Get in touch</span>
-            <h2 class="section-title">Contact</h2>
-            <div class="section-line"></div>
-            <p class="section-subtitle">
-              Have a question, project idea, or just want to connect? Send a message or reach out
-              directly.
-            </p>
-          </div>
-
-          <div class="contact-layout">
-            <!-- Left Column: Direct Social & Email Links -->
-            <div class="contact-info reveal">
-              <div class="contact-item card">
-                <div class="contact-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                  </svg>
-                </div>
-                <div class="contact-meta">
-                  <span class="contact-label">Email</span>
-                  <!-- Replace placeholder email with your real email address -->
-                  <a href="mailto:harshali.nehte@example.com" class="contact-value" id="emailText">
-                    harshali.nehte@example.com
-                  </a>
-                </div>
-                <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
-                  Copy
-                </button>
-              </div>
-
-              <a
-                href="https://github.com/your-username"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-item contact-link-card card"
-              >
-                <div class="contact-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
-                    />
-                  </svg>
-                </div>
-                <div class="contact-meta">
-                  <span class="contact-label">GitHub</span>
-                  <span class="contact-value">github.com/your-username</span>
-                </div>
-                <span class="contact-arrow" aria-hidden="true">&nearr;</span>
-              </a>
-
-              <a
-                href="https://www.linkedin.com/in/your-profile"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-item contact-link-card card"
-              >
-                <div class="contact-icon contact-icon-blue" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8h4V23h-4V8Zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.16V23h-4V8Z"
-                    />
-                  </svg>
-                </div>
-                <div class="contact-meta">
-                  <span class="contact-label">LinkedIn</span>
-                  <span class="contact-value">linkedin.com/in/your-profile</span>
-                </div>
-                <span class="contact-arrow" aria-hidden="true">&nearr;</span>
-              </a>
-            </div>
-
-            <!-- Right Column: Contact Form -->
-            <form class="contact-form card reveal reveal-delay-1" id="contactForm" novalidate>
-              <h3 class="form-title">Send a Message</h3>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="senderName">Your Name</label>
-                  <input
-                    type="text"
-                    id="senderName"
-                    name="name"
-                    placeholder="Enter your name"
-                    required
-                  />
-                </div>
-                <div class="form-group">
-                  <label for="senderEmail">Your Email</label>
-                  <input
-                    type="email"
-                    id="senderEmail"
-                    name="email"
-                    placeholder="you@example.com"
-                    required
-                  />
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="senderMessage">Message</label>
-                <textarea
-                  id="senderMessage"
-                  name="message"
-                  rows="4"
-                  placeholder="Write your message here..."
-                  required
-                ></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary form-submit">
-                <span>Send Message</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <line x1="22" y1="2" x2="11" y2="13"></line>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                </svg>
-              </button>
-              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-            </form>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ==================== 8. FOOTER ==================== -->
-    <footer class="footer">
-      <div class="container footer-content">
-        <div class="footer-brand">
-          <span class="logo-mark logo-mark-sm">HN</span>
-          <p class="footer-copy">
-            &copy; <span id="currentYear">2026</span> Harshali Nehte. Built with HTML, CSS &amp;
-            JavaScript.
+        <div class="section-header reveal">
+          <span class="section-kicker">What I work with</span>
+          <h2 class="section-title">Skills</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            The three core areas I actively build and practice in.
           </p>
         </div>
-        <div class="footer-links">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#home" class="back-to-top">Top &uarr;</a>
+
+        <div class="skills-grid">
+
+          <!-- Java -->
+          <article class="skill-card card reveal">
+            <div class="skill-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="skill-index">01</span>
+            </div>
+
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">
+              Object-oriented programming, structured problem-solving, and developing clean
+              desktop and game applications.
+            </p>
+
+            <div class="skill-pills">
+              <span>OOP</span>
+              <span>Core Logic</span>
+              <span>Problem Solving</span>
+            </div>
+          </article>
+
+          <!-- UI/UX -->
+          <article class="skill-card card reveal reveal-delay-1">
+            <div class="skill-header">
+              <div class="skill-icon skill-icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <span class="skill-index">02</span>
+            </div>
+
+            <h3 class="skill-name">UI/UX Design</h3>
+            <p class="skill-desc">
+              Crafting clean visual hierarchies, intuitive layouts, and smooth user experiences
+              focused on clarity and usability.
+            </p>
+
+            <div class="skill-pills">
+              <span>Layouts</span>
+              <span>Wireframing</span>
+              <span>Usability</span>
+            </div>
+          </article>
+
+          <!-- SQL -->
+          <article class="skill-card card reveal reveal-delay-2">
+            <div class="skill-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="skill-index">03</span>
+            </div>
+
+            <h3 class="skill-name">SQL</h3>
+            <p class="skill-desc">
+              Designing structured relational tables, writing accurate queries, and managing
+              organized datasets reliably.
+            </p>
+
+            <div class="skill-pills">
+              <span>Queries</span>
+              <span>Tables</span>
+              <span>Relational Data</span>
+            </div>
+          </article>
+
         </div>
       </div>
-    </footer>
+    </section>
 
-    <!-- Main JavaScript File -->
-    <script src="script.js"></script>
-  </body>
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-kicker">Featured work</span>
+          <h2 class="section-title">Projects</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            Practical projects built to apply programming, database, and interface design skills.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Snake Game -->
+          <article class="project-card card reveal">
+
+            <div class="project-media">
+              <img src="assets/snake-game.svg" alt="Snake Game Java preview illustration" />
+              <span class="project-badge">Java Project</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Snake Game</h3>
+
+              <p class="project-desc">
+                A classic arcade-style Snake Game developed using Java with responsive keyboard
+                controls, dynamic food spawning, collision detection, and live score tracking.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">Java</span>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/harshalinehte-cpu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                  <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Samadhan AI -->
+          <article class="project-card card reveal reveal-delay-1">
+
+            <div class="project-media">
+              <img src="assets/samadhan-ai.svg" alt="Samadhan AI group project preview illustration" />
+              <span class="project-badge badge-blue">Group Project</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Samadhan AI</h3>
+
+              <p class="project-desc">
+                A collaborative full-stack web application created as a group project, allowing
+                users to submit queries and view clear, structured solutions through an intuitive
+                interface backed by MongoDB.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">React.js</span>
+                <span class="tag">MongoDB</span>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/harshalinehte-cpu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                  <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section class="section" id="education">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-kicker">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline reveal">
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+
+            <div class="timeline-card card">
+
+              <div class="timeline-top">
+                <span class="timeline-year">2024 – 2028</span>
+                <span class="timeline-status">Undergraduate</span>
+              </div>
+
+              <h3 class="education-degree">B.Tech in Information Technology</h3>
+
+              <p class="education-college">
+                Bansal Institute of Science and Technology, Bhopal
+              </p>
+
+              <p class="education-summary">
+                Building a strong academic foundation in software development, object-oriented
+                programming with Java, relational database concepts using SQL, and user-centered
+                interface design.
+              </p>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-kicker">Get in touch</span>
+          <h2 class="section-title">Contact</h2>
+          <div class="section-line"></div>
+
+          <p class="section-subtitle">
+            Have a question, project idea, or just want to connect? Send a message or reach out
+            directly.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+
+          <!-- Contact Information -->
+          <div class="contact-info reveal">
+
+            <!-- Email -->
+            <div class="contact-item card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+
+              <div class="contact-meta">
+                <span class="contact-label">Email</span>
+                <a href="mailto:harshalinehte@gmail.com" class="contact-value" id="emailText">
+                  harshalinehte@gmail.com
+                </a>
+              </div>
+
+              <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <!-- GitHub -->
+            <a
+              href="https://github.com/harshalinehte-cpu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item contact-link-card card"
+            >
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+              </div>
+
+              <div class="contact-meta">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/harshalinehte-cpu</span>
+              </div>
+
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/harshali-nehte-a5938632b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item contact-link-card card"
+            >
+              <div class="contact-icon contact-icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8h4V23h-4V8Zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.16V23h-4V8Z" />
+                </svg>
+              </div>
+
+              <div class="contact-meta">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/harshali-nehte-a5938632b/</span>
+              </div>
+
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form card reveal reveal-delay-1" id="contactForm" novalidate>
+
+            <h3 class="form-title">Send a Message</h3>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail">Your Email</label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <div class="footer-brand">
+        <span class="logo-mark logo-mark-sm">HN</span>
+
+        <p class="footer-copy">
+          &copy; <span id="currentYear">2026</span> Harshali Nehte.
+          Built with HTML, CSS &amp; JavaScript.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#home" class="back-to-top">Top &uarr;</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
 </html>
