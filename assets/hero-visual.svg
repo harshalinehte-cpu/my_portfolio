@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" width="520" height="460" role="img" aria-label="Abstract developer workspace and UI/UX illustration">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="accentGradSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="windowBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252830" />
+      <stop offset="100%" stop-color="#1C1F26" />
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D313B" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#22252D" stop-opacity="0.92" />
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Subtle radial halo -->
+  <circle cx="260" cy="230" r="200" fill="url(#centerGlow)" />
+
+  <!-- Decorative orbit rings -->
+  <circle cx="260" cy="230" r="176" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="6 8" />
+  <circle cx="260" cy="230" r="136" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+
+  <!-- Main Code Editor Window -->
+  <g filter="url(#softShadow)">
+    <rect x="64" y="76" width="350" height="248" rx="18" fill="url(#windowBg)" stroke="url(#accentGrad)" stroke-opacity="0.35" stroke-width="1.4" />
+    <!-- Top Bar -->
+    <path d="M82 76 H396 Q414 76 414 94 V114 H64 V94 Q64 76 82 76 Z" fill="#2A2E38" />
+    <circle cx="90" cy="95" r="5" fill="#A78BFA" />
+    <circle cx="108" cy="95" r="5" fill="#60A5FA" />
+    <circle cx="126" cy="95" r="5" fill="#FFFFFF" fill-opacity="0.28" />
+    <rect x="166" y="88" width="144" height="14" rx="7" fill="#1F222A" />
+    <text x="238" y="98.5" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#9CA3AF">Portfolio.java</text>
+
+    <!-- Line Numbers -->
+    <g font-family="monospace" font-size="11" fill="#6B7280">
+      <text x="84" y="142">01</text>
+      <text x="84" y="166">02</text>
+      <text x="84" y="190">03</text>
+      <text x="84" y="214">04</text>
+      <text x="84" y="238">05</text>
+      <text x="84" y="262">06</text>
+      <text x="84" y="286">07</text>
+    </g>
+
+    <!-- Stylized Java Code Lines -->
+    <g font-family="monospace" font-size="11.5">
+      <text x="112" y="142"><tspan fill="#A78BFA">public class</tspan> <tspan fill="#60A5FA">Developer</tspan> <tspan fill="#E5E7EB">{</tspan></text>
+      <text x="128" y="166"><tspan fill="#9CA3AF">String</tspan> <tspan fill="#F3F4F6">name</tspan> = <tspan fill="#A78BFA">"Harshali Nehte"</tspan>;</text>
+      <text x="128" y="190"><tspan fill="#9CA3AF">String</tspan> <tspan fill="#F3F4F6">degree</tspan> = <tspan fill="#60A5FA">"B.Tech IT"</tspan>;</text>
+      <text x="128" y="214"><tspan fill="#9CA3AF">String[]</tspan> <tspan fill="#F3F4F6">skills</tspan> = {</text>
+      <text x="148" y="238"><tspan fill="#A78BFA">"Java"</tspan>, <tspan fill="#60A5FA">"UI/UX"</tspan>, <tspan fill="#A78BFA">"SQL"</tspan></text>
+      <text x="128" y="262"><tspan fill="#E5E7EB">};</tspan></text>
+      <text x="112" y="286"><tspan fill="#E5E7EB">}</tspan></text>
+    </g>
+
+    <!-- Accent cursor bar -->
+    <rect x="124" y="276" width="2.5" height="13" rx="1" fill="#60A5FA" />
+  </g>
+
+  <!-- Secondary Floating UI/UX Wireframe Card (bottom-right overlap) -->
+  <g filter="url(#softShadow)">
+    <rect x="272" y="248" width="194" height="142" rx="16" fill="url(#cardGlass)" stroke="url(#accentGrad)" stroke-opacity="0.45" stroke-width="1.3" />
+    <!-- Mini Header -->
+    <rect x="290" y="266" width="58" height="10" rx="5" fill="url(#accentGrad)" />
+    <circle cx="442" cy="271" r="6" fill="#60A5FA" fill-opacity="0.3" stroke="#60A5FA" stroke-width="1.2" />
+    <!-- Mini Layout Grid -->
+    <rect x="290" y="288" width="158" height="34" rx="8" fill="url(#accentGradSoft)" stroke="#A78BFA" stroke-opacity="0.25" />
+    <rect x="302" y="299" width="84" height="6" rx="3" fill="#F3F4F6" fill-opacity="0.85" />
+    <rect x="302" y="310" width="54" height="4" rx="2" fill="#9CA3AF" fill-opacity="0.65" />
+
+    <rect x="290" y="332" width="74" height="42" rx="8" fill="#1D2027" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <circle cx="308" cy="353" r="8" fill="#8B5CF6" fill-opacity="0.35" />
+    <rect x="322" y="348" width="30" height="5" rx="2.5" fill="#E5E7EB" fill-opacity="0.7" />
+    <rect x="322" y="357" width="22" height="4" rx="2" fill="#9CA3AF" fill-opacity="0.5" />
+
+    <rect x="374" y="332" width="74" height="42" rx="8" fill="#1D2027" stroke="#FFFFFF" stroke-opacity="0.08" />
+    <circle cx="392" cy="353" r="8" fill="#3B82F6" fill-opacity="0.35" />
+    <rect x="406" y="348" width="30" height="5" rx="2.5" fill="#E5E7EB" fill-opacity="0.7" />
+    <rect x="406" y="357" width="22" height="4" rx="2" fill="#9CA3AF" fill-opacity="0.5" />
+  </g>
+
+  <!-- Secondary Floating SQL Database Mini Card (bottom-left overlap) -->
+  <g filter="url(#softShadow)">
+    <rect x="38" y="294" width="164" height="84" rx="14" fill="url(#cardGlass)" stroke="#60A5FA" stroke-opacity="0.38" stroke-width="1.2" />
+    <!-- Mini Database Icon -->
+    <g transform="translate(56, 318)" stroke="#60A5FA" stroke-width="1.8" fill="none">
+      <ellipse cx="14" cy="6" rx="12" ry="4.5" />
+      <path d="M2 6 v14 c0 2.5 5.4 4.5 12 4.5 s12-2 12-4.5 V6" />
+      <path d="M2 13 c0 2.5 5.4 4.5 12 4.5 s12-2 12-4.5" />
+    </g>
+    <text x="96" y="330" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#F3F4F6">SQL Data</text>
+    <rect x="96" y="339" width="84" height="5" rx="2.5" fill="url(#accentGrad)" fill-opacity="0.75" />
+    <rect x="96" y="350" width="62" height="4" rx="2" fill="#9CA3AF" fill-opacity="0.45" />
+  </g>
+
+  <!-- Decorative sparkles -->
+  <g fill="url(#accentGrad)">
+    <circle cx="446" cy="116" r="4" />
+    <circle cx="464" cy="144" r="2.5" fill-opacity="0.6" />
+    <circle cx="62" cy="126" r="3" fill-opacity="0.7" />
+    <circle cx="222" cy="404" r="3.5" fill-opacity="0.65" />
+  </g>
+</svg>
